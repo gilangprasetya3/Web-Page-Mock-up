@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outdated Browser Notice</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="outdated-browser">
+        <section class="notice" aria-labelledby="notice-title">
+            <div class="notice-icon" aria-hidden="true">
+                <img src="Assets/exclamation-triangle.svg" alt="">
+            </div>
+            <div class="notice-content">
+                <p class="notice-title" id="notice-title">
+                    Your browser <span>Internet Explorer 11</span> is deprecated
+                </p>
+                <p class="notice-description">
+                    Modern browsers protect your device from viruses and support new technologies.
+                    That’s why we decided to stop supporting your current browser or your browser version.
+                    To access our website, please download one of the browsers below.
+                </p>
+                <a class="notice-btn" href="https://www.google.com/chrome/" target="_blank" rel="noreferrer noopener">
+                    How do I update my browser?
+                </a>
+            </div>
+        </section>
+
+        <section class="browser-grid" aria-label="Modern browser download options">
+            <article class="browser-card chrome">
+                <div class="browser-icon">
+                    <img src="Assets/chrome.svg" alt="Google Chrome logo">
+                </div>
+                <div class="browser-details">
+                    <h3>Google Chrome</h3>
+                    <p class="version">Version 40+</p>
+                </div>
+                <button class="download-btn" type="button">
+                    <span>Download</span>
+                    <img src="Assets/download.svg" alt="" aria-hidden="true">
+                </button>
+            </article>
+
+            <article class="browser-card firefox">
+                <div class="browser-icon">
+                    <img src="Assets/firefox-browser.svg" alt="Mozilla Firefox logo">
+                </div>
+                <div class="browser-details">
+                    <h3>Mozilla Firefox</h3>
+                    <p class="version">Version 40+</p>
+                </div>
+                <button class="download-btn" type="button">
+                    <span>Download</span>
+                    <img src="Assets/download.svg" alt="" aria-hidden="true">
+                </button>
+            </article>
+
+            <article class="browser-card edge">
+                <div class="browser-icon">
+                    <img src="Assets/edge.svg" alt="Microsoft Edge logo">
+                </div>
+                <div class="browser-details">
+                    <h3>Microsoft Edge</h3>
+                    <p class="version">Version 40+</p>
+                </div>
+                <button class="download-btn" type="button">
+                    <span>Download</span>
+                    <img src="Assets/download.svg" alt="" aria-hidden="true">
+                </button>
+            </article>
+
+            <article class="browser-card safari">
+                <div class="browser-icon">
+                    <img src="Assets/safari.svg" alt="Apple Safari logo">
+                </div>
+                <div class="browser-details">
+                    <h3>Apple Safari</h3>
+                    <p class="version">Version 40+</p>
+                </div>
+                <button class="download-btn" type="button">
+                    <span>Download</span>
+                    <img src="Assets/download.svg" alt="" aria-hidden="true">
+                </button>
+            </article>
+
+            <article class="browser-card opera">
+                <div class="browser-icon">
+                    <img src="Assets/opera.svg" alt="Opera logo">
+                </div>
+                <div class="browser-details">
+                    <h3>Opera</h3>
+                    <p class="version">Version 40+</p>
+                </div>
+                <button class="download-btn" type="button">
+                    <span>Download</span>
+                    <img src="Assets/download.svg" alt="" aria-hidden="true">
+                </button>
+            </article>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
